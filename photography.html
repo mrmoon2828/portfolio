@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moon's Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mahmudur's Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="menu">
+        <a href="hobbies.html">Hobbies &#9662;</a>
+        <div class="options">
+          <a href="photography.html">Photography</a>
+          <a href="gaming.html">Gaming and Esports</a>
+          <a href="travelling.html">Travelling</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="title">Moon's Gallery</h2>
+    <p class="box narrow">Ever since I was very young, I have loved taking pictures. We live in a fleeting moment, and no one can catch time, but a photograph can keep it in a frame. That is why photography is very special to me.</p>
+
+    <section>
+      <img id="big" class="photo big" src="images/photo4.jpg" alt="Selected photo">
+      <h3 id="name">City Lights</h3>
+      <p id="note">When the sky catches fire and the city switches on.</p>
+
+      <div class="thumbs">
+        <img src="images/photo4.jpg" alt="City Lights" title="When the sky catches fire and the city switches on." onclick="show(this)">
+        <img src="images/photo9.jpg" alt="Last Glow" title="The day's goodbye, painted in orange." onclick="show(this)">
+        <img src="images/photo3.jpg" alt="Evening Ride" title="Riding home with the last light of the day." onclick="show(this)">
+        <img src="images/photo5.jpg" alt="Rainy Junction" title="Rain slows everything down, but life keeps moving." onclick="show(this)">
+        <img src="images/photo6.jpg" alt="Under the Shade" title="Shelter, strangers and the sound of rain." onclick="show(this)">
+        <img src="images/photo1.jpg" alt="The Yellow Wagon" title="Some journeys begin by simply standing still." onclick="show(this)">
+        <img src="images/photo2.jpg" alt="Above the Town" title="A quiet moment above a busy world." onclick="show(this)">
+        <img src="images/photo7.jpg" alt="The Window" title="Even a dark room has a view of something green." onclick="show(this)">
+        <img src="images/photo8.jpg" alt="Umbrella Sky" title="A night where the sky bloomed with colours." onclick="show(this)">
+      </div>
+    </section>
+
+    <script>
+      function show(photo) {
+        document.getElementById("big").src = photo.src;
+        document.getElementById("name").innerHTML = photo.alt;
+        document.getElementById("note").innerHTML = photo.title;
+      }
+    </script>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mahmudur</p>
+  </footer>
+
+</body>
+</html>

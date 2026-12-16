@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Moon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mahmudur's Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="menu">
+        <a href="hobbies.html">Hobbies &#9662;</a>
+        <div class="options">
+          <a href="photography.html">Photography</a>
+          <a href="gaming.html">Gaming and Esports</a>
+          <a href="travelling.html">Travelling</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="title">Let's Connect</h2>
+    <p class="box narrow">I hope this portfolio shows you a side of me you didn't know before. I'm always looking to improve myself, so I'd be thankful for any suggestion or guidance you'd like to share.</p>
+
+    <form class="postcard">
+      <div class="left">
+        <label for="message">Message or Feedback</label>
+        <textarea id="message" rows="9" placeholder="Write your message here"></textarea>
+      </div>
+
+      <div class="right">
+        <div class="stamp">Sylhet</div>
+        <div class="address">
+          <b>Mahmudur Rahim Moon</b><br>
+          <a class="email" href="mailto:mdmahmudur28@gmail.com">mdmahmudur28@gmail.com</a>
+        </div>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your full name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="name@example.com">
+
+        <p>Pick your interests</p>
+        <label class="tag"><input type="checkbox"> Web Design</label>
+        <label class="tag"><input type="checkbox"> Programming</label>
+        <label class="tag"><input type="checkbox"> Database</label>
+        <label class="tag"><input type="checkbox"> Photography</label>
+        <label class="tag"><input type="checkbox"> Gaming</label>
+        <label class="tag"><input type="checkbox"> Travelling</label>
+
+        <p>How should I reply?</p>
+        <label class="tag"><input type="radio" name="reply" checked> Email</label>
+        <label class="tag"><input type="radio" name="reply"> Phone</label>
+
+        <p><label for="department">Your Department</label></p>
+        <select id="department">
+          <option>Select your department</option>
+          <option>CSE</option>
+          <option>EEE</option>
+          <option>BBA</option>
+          <option>English</option>
+          <option>Other</option>
+        </select>
+
+        <button type="submit">Send message</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Thanks for visiting my portfolio!')">Alert</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mahmudur</p>
+  </footer>
+
+</body>
+</html>
